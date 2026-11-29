@@ -10,10 +10,11 @@ export interface Projeto {
   id: string;
   titulo: string;
   descricao: string;
-  imagem: string;
+  imagens: string[];
   tecnologias: string[];
   githubUrl?: string;
   deployUrl?: string;
+  emBreve?: boolean;
 }
 
 export interface Servico {

@@ -1,14 +1,24 @@
+import { useState } from "react";
 import {
   FaArrowRight,
   FaPaperPlane,
   FaGithub,
   FaLinkedin,
   FaEnvelope,
+  FaCheck,
   FaCode,
 } from "react-icons/fa";
 import fotoPerfil from "../../assets/foto-sem-fundo.png";
 
 export function Inicio() {
+  const [copiado, setCopiado] = useState(false);
+
+  function copiarEmail() {
+    navigator.clipboard.writeText("gustavociriaco5@hotmail.com");
+    setCopiado(true);
+    setTimeout(() => setCopiado(false), 2000);
+  }
+
   return (
     <section id="inicio" className="inicio">
       <div className="container inicio-grid">
@@ -20,7 +30,9 @@ export function Inicio() {
             <span className="texto-gradiente">Ciriaco</span>
           </h1>
 
-          <p className="subtitulo">Desenvolvedor Full Stack |</p>
+          <p className="subtitulo">
+            Desenvolvedor Full Stack<span className="cursor">|</span>
+          </p>
 
           <p className="bio">
             Desenvolvedor focado em criar aplicações web modernas, responsivas e
@@ -28,10 +40,10 @@ export function Inicio() {
           </p>
 
           <div className="acoes">
-            <a href="projetos" className="btn-primario">
+            <a href="#projetos" className="btn-primario">
               Ver Projetos <FaArrowRight />
             </a>
-            <a href="contato" className="btn-secundario">
+            <a href="#contato" className="btn-secundario">
               Entrar em Contato <FaPaperPlane />
             </a>
           </div>
@@ -53,9 +65,19 @@ export function Inicio() {
             >
               <FaLinkedin />
             </a>
-            <a href="mailto:gustavociriaco5@hotmail.com" aria-label="E-mail">
-              <FaEnvelope />
-            </a>
+            <button
+              type="button"
+              onClick={copiarEmail}
+              aria-label="Copiar e-mail"
+              title={
+                copiado
+                  ? "E-mail copiado!"
+                  : "Copiar gustavociriaco5@hotmail.com"
+              }
+              className="btn-rede"
+            >
+              {copiado ? <FaCheck color="#4ade80" /> : <FaEnvelope />}
+            </button>
           </div>
         </div>
 
