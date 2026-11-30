@@ -24,7 +24,7 @@ Este projeto foi estruturado priorizando manutenibilidade, performance e zero de
 
 |               Galeria de Projetos (Modal)                |                     Versão Mobile                     |
 | :------------------------------------------------------: | :---------------------------------------------------: |
-| ![Modal de Projetos](./.github/assets/preview-modal.png) | ![Versão Mobile](./.github/assets/preview-mobile.png) |
+| ![Modal de Projetos](./.github/public/preview-modal.png) | ![Versão Mobile](./.github/assets/preview-mobile.png) |
 
 ---
 
