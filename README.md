@@ -4,7 +4,7 @@ Aplicação web desenvolvida em **React + TypeScript** para apresentar meus proj
 
 🔗 **Deploy em produção:** [portfolio-gustavo-eight.vercel.app](https://portfolio-gustavo-eight.vercel.app/)
 
-![Preview Desktop](./.github/assets/preview-desktop.png)
+![Preview Desktop](./public/preview-desktop.png)
 
 ---
 
@@ -22,9 +22,9 @@ Este projeto foi estruturado priorizando manutenibilidade, performance e zero de
 
 ## Visualização
 
-|               Galeria de Projetos (Modal)                |                     Versão Mobile                     |
-| :------------------------------------------------------: | :---------------------------------------------------: |
-| ![Modal de Projetos](./.github/public/preview-modal.png) | ![Versão Mobile](./.github/assets/preview-mobile.png) |
+|           Galeria de Projetos (Modal)            |                 Versão Mobile                 |
+| :----------------------------------------------: | :-------------------------------------------: |
+| ![Modal de Projetos](./public/preview-modal.png) | ![Versão Mobile](./public/preview-mobile.png) |
 
 ---
 
